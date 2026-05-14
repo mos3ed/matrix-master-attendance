@@ -1,0 +1,11 @@
+<h2>Confirm Attendance</h2>
+
+<p>Username: {{ user.username }}</p>
+<p>First name: {{ user.first_name }}</p>
+<p>Last name: {{ user.last_name }}</p>
+<p>Date: {{ session.date }}</p>
+
+<form method="POST">
+    {% csrf_token %}
+    <button type="submit">Agree</button>
+</form>

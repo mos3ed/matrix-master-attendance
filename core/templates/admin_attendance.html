@@ -1,0 +1,25 @@
+<h1>Attendance</h1>
+<table>
+<tr><th>User</th><th>Time</th></tr>
+{% for a in attendance %}
+<tr>
+    <td>{{ a.user.username }}</td>
+    <td>{{ a.timestamp }}</td>
+</tr>
+{% endfor %}
+</table>
+<h2>Attendance List</h2>
+
+<table border="1">
+    <tr>
+        <th>User</th>
+        <th>Date</th>
+    </tr>
+
+    {% for a in attendance %}
+    <tr>
+        <td>{{ a.user.username }}</td>
+        <td>{{ a.timestamp }}</td>
+    </tr>
+    {% endfor %}
+</table>
